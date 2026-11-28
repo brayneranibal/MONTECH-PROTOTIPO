@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Montech Perú | Starlink, Accesorios y Estabilizadores Forza</title>
+  <meta name="description"
+    content="Montech Perú: venta de kits Starlink Gen 3 y Mini, accesorios originales de instalación y estabilizadores/UPS Forza. Precios en Soles y envíos a todo el Perú." />
+
+  <!-- Open Graph / Vista previa al compartir en WhatsApp, Facebook e Instagram -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_PE" />
+  <meta property="og:site_name" content="Montech Perú" />
+  <meta property="og:title" content="Montech Perú | Starlink, Accesorios y Estabilizadores Forza" />
+  <meta property="og:description"
+    content="Kits Starlink, soportes, cables y protección eléctrica Forza en Soles. Cotiza rápido por WhatsApp con envíos a Lima y provincias." />
+  <meta property="og:image" content="assets/images/hero-starlink.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Montech Perú | Starlink &amp; Forza" />
+  <meta name="twitter:description"
+    content="Conectividad satelital Starlink y protección eléctrica Forza con asesoría especializada en Perú." />
+  <meta name="twitter:image" content="assets/images/hero-starlink.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <!-- Barra de navegación -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#inicio" class="brand" aria-label="Montech Inicio">
+        <img src="assets/logo.svg" alt="Logo Montech" class="brand__logo" width="40" height="40" />
+        <div class="brand__text">
+          <span class="brand__name">MONTECH</span>
+          <span class="brand__tag">Starlink &amp; Forza · Perú</span>
+        </div>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Navegación principal">
+        <a href="#inicio" class="is-current">Inicio</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#calculadora">Asistente Forza</a>
+        <a href="#combo">Combos</a>
+        <a href="#testimonios">Clientes</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="Cambiar tema claro u oscuro"
+          title="Cambiar modo claro / oscuro">
+          <span class="theme-btn__icon" id="themeIcon">☀️</span>
+        </button>
+
+        <button class="cart-btn" id="openCartBtn" type="button" aria-label="Abrir carrito de cotización">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-btn__label">Cotizar</span>
+          <span class="cart-btn__badge" id="cartCount">0</span>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Portada -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg">
+        <img src="assets/images/hero-starlink.jpg" alt="Antena satelital Starlink bajo cielo nocturno" />
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="container hero__content">
+        <div class="hero__copy">
+          <span class="pill">
+            <span class="pill__dot"></span>
+            Envíos a Lima y provincias de todo el Perú
+          </span>
+          <h1>
+            Internet <span class="text-cyan">Starlink</span> sin límites y energía segura con <span
+              class="text-amber">Forza</span>
+          </h1>
+          <p class="hero__subtitle">
+            En <strong>Montech</strong> encuentras kits Starlink, soportes, cables, adaptadores Ethernet y
+            estabilizadores o UPS Forza con precios en Soles y asesoría técnica directa.
+          </p>
+          <div class="hero__cta">
+            <a href="#catalogo" class="btn btn--primary">Ver catálogo en Soles</a>
+            <a href="#calculadora" class="btn btn--ghost">¿Qué Forza necesito?</a>
+            <a href="#contacto" class="btn btn--whatsapp" id="heroWhatsappBtn">Cotizar por WhatsApp</a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="stat">
+              <strong>100% Original</strong>
+              <span>Equipos sellados y garantizados</span>
+            </div>
+            <div class="stat">
+              <strong>Yape · Plin · Bancos</strong>
+              <span>Pagos rápidos y seguros</span>
+            </div>
+            <div class="stat">
+              <strong>Todo el Perú</strong>
+              <span>Lima 24h · Shalom y Olva</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Franja de confianza y medios de pago Perú -->
+    <section class="trust-strip" aria-label="Medios de pago y envíos en Perú">
+      <div class="container trust-strip__inner">
+        <div class="trust-group">
+          <span class="trust-label">Pagos aceptados:</span>
+          <div class="pay-badges">
+            <span class="pay-badge pay-badge--yape">Yape</span>
+            <span class="pay-badge pay-badge--plin">Plin</span>
+            <span class="pay-badge">BCP / BBVA / Interbank</span>
+            <span class="pay-badge">Tarjetas Visa / Mastercard</span>
+          </div>
+        </div>
+        <div class="trust-group">
+          <span class="trust-label">Envíos seguros:</span>
+          <div class="pay-badges">
+            <span class="pay-badge">Delivery Lima 24h</span>
+            <span class="pay-badge">Shalom / Olva Provincias</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categorías destacadas -->
+    <section class="section reveal" id="categorias">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Líneas principales</span>
+          <h2>Todo lo que necesitas para conectarte y proteger tus equipos</h2>
+          <p>Selecciona una categoría para filtrar el catálogo automáticamente.</p>
+        </div>
+
+        <div class="categories-grid">
+          <article class="cat-card cat-card--cyan" data-filter-jump="starlink">
+            <div class="cat-card__img">
+              <img src="assets/images/starlink-kit.jpg" alt="Kits Starlink" loading="lazy" />
+            </div>
+            <div class="cat-card__body">
+              <span class="tag tag--cyan">Starlink</span>
+              <h3>Kits Starlink</h3>
+              <p>Estándar Gen 3 y Starlink Mini para hogar, empresa, campo o zonas rurales.</p>
+              <span class="cat-card__link">Ver kits →</span>
+            </div>
+          </article>
+
+          <article class="cat-card cat-card--cyan" data-filter-jump="accesorios">
+            <div class="cat-card__img">
+              <img src="assets/images/starlink-accessories.jpg" alt="Accesorios Starlink" loading="lazy" />
+            </div>
+            <div class="cat-card__body">
+              <span class="tag tag--cyan">Instalación</span>
+              <h3>Accesorios Starlink</h3>
+              <p>Soportes de pared/techo, adaptadores de mástil, cables de 45 m y Ethernet.</p>
+              <span class="cat-card__link">Ver accesorios →</span>
+            </div>
+          </article>
+
+          <article class="cat-card cat-card--amber" data-filter-jump="estabilizadores">
+            <div class="cat-card__img">
+              <img src="assets/images/forza-stabilizer.jpg" alt="Estabilizadores Forza" loading="lazy" />
+            </div>
+            <div class="cat-card__body">
+              <span class="tag tag--amber">Forza Power</span>
+              <h3>Estabilizadores Forza</h3>
+              <p>Reguladores automáticos de voltaje (AVR) y supresores contra picos eléctricos.</p>
+              <span class="cat-card__link">Ver estabilizadores →</span>
+            </div>
+          </article>
+
+          <article class="cat-card cat-card--amber" data-filter-jump="ups">
+            <div class="cat-card__img">
+              <img src="assets/images/forza-ups.jpg" alt="UPS Forza" loading="lazy" />
+            </div>
+            <div class="cat-card__body">
+              <span class="tag tag--amber">Respaldo</span>
+              <h3>UPS Forza</h3>
+              <p>Batería de respaldo para mantener tu Starlink, router y PC activos ante apagones.</p>
+              <span class="cat-card__link">Ver UPS →</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo interactivo -->
+    <section class="section section--alt reveal" id="catalogo">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <span class="eyebrow">Catálogo Montech</span>
+            <h2>Equipos disponibles en Soles (S/)</h2>
+            <p>Filtra, ordena y agrega productos a tu cotización para pedir directo por WhatsApp.</p>
+          </div>
+
+          <div class="catalog-tools">
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input type="search" id="searchInput" placeholder="Buscar Starlink, cable, Forza, UPS..."
+                aria-label="Buscar productos" />
+            </div>
+
+            <select id="sortSelect" class="sort-select" aria-label="Ordenar productos">
+              <option value="featured">Ordenar: Destacados</option>
+              <option value="price-asc">Precio: Menor a mayor</option>
+              <option value="price-desc">Precio: Mayor a menor</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-bar" id="filterBar" role="tablist" aria-label="Filtrar por categoría">
+          <button class="filter-chip is-active" data-category="all" type="button">Todos</button>
+          <button class="filter-chip" data-category="starlink" type="button">Kits Starlink</button>
+          <button class="filter-chip" data-category="accesorios" type="button">Accesorios Starlink</button>
+          <button class="filter-chip" data-category="estabilizadores" type="button">Estabilizadores Forza</button>
+          <button class="filter-chip" data-category="ups" type="button">UPS Forza</button>
+          <button class="filter-chip" data-category="combos" type="button">Combos</button>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+          <!-- Renderizado dinámico desde js/app.js -->
+        </div>
+
+        <div class="empty-state hidden" id="emptyState">
+          <p>No encontramos productos que coincidan con tu búsqueda.</p>
+          <button class="btn btn--ghost" id="resetFiltersBtn" type="button">Mostrar todo el catálogo</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Asistente Interactivo: ¿Qué Forza necesito? -->
+    <section class="section reveal" id="calculadora">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Asistente interactivo Montech</span>
+          <h2>¿Qué Estabilizador o UPS Forza necesito?</h2>
+          <p>Marca los equipos que quieres conectar y te recomendamos el modelo Forza ideal al instante.</p>
+        </div>
+
+        <div class="calc-card">
+          <div class="calc-inputs">
+            <div class="calc-step">
+              <h3>1. Selecciona tus equipos</h3>
+              <div class="device-grid" id="calcDevices">
+                <label class="device-opt">
+                  <input type="checkbox" value="75" data-label="Starlink Gen 3" checked />
+                  <span class="device-opt__box">
+                    <strong>Starlink Gen 3</strong>
+                    <small>~75W</small>
+                  </span>
+                </label>
+                <label class="device-opt">
+                  <input type="checkbox" value="40" data-label="Starlink Mini" />
+                  <span class="device-opt__box">
+                    <strong>Starlink Mini</strong>
+                    <small>~40W</small>
+                  </span>
+                </label>
+                <label class="device-opt">
+                  <input type="checkbox" value="140" data-label="Laptop / PC Oficina" />
+                  <span class="device-opt__box">
+                    <strong>Laptop / PC Oficina</strong>
+                    <small>~140W</small>
+                  </span>
+                </label>
+                <label class="device-opt">
+                  <input type="checkbox" value="420" data-label="PC Gamer / Workstation" />
+                  <span class="device-opt__box">
+                    <strong>PC Gamer / Pro</strong>
+                    <small>~420W</small>
+                  </span>
+                </label>
+                <label class="device-opt">
+                  <input type="checkbox" value="90" data-label="Monitor / Smart TV" />
+                  <span class="device-opt__box">
+                    <strong>Monitor / Smart TV</strong>
+                    <small>~90W</small>
+                  </span>
+                </label>
+                <label class="device-opt">
+                  <input type="checkbox" value="45" data-label="Router Mesh / Cámaras" />
+                  <span class="device-opt__box">
+                    <strong>Router / Cámaras</strong>
+                    <small>~45W</small>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <div class="calc-step">
+              <h3>2. ¿Necesitas batería si se corta la luz?</h3>
+              <div class="mode-toggle" id="calcMode">
+                <button type="button" class="mode-btn is-active" data-mode="ups">
+                  <strong>Sí, con respaldo (UPS)</strong>
+                  <span>Mantiene tu Starlink encendido en apagones</span>
+                </button>
+                <button type="button" class="mode-btn" data-mode="stabilizer">
+                  <strong>Solo estabilizar voltaje</strong>
+                  <span>Protege contra picos y bajones de tensión</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-result" id="calcResult">
+            <!-- Renderizado dinámico por js/app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner Combo Starlink + Forza -->
+    <section class="section section--alt reveal" id="combo">
+      <div class="container">
+        <div class="combo-banner">
+          <div class="combo-banner__content">
+            <span class="tag tag--amber">Recomendación técnica Montech</span>
+            <h2>¿Por qué proteger tu Starlink con un UPS o Estabilizador Forza?</h2>
+            <p>
+              En muchas zonas del Perú los bajones de voltaje y microcortes reinician la antena Starlink o dañan su
+              fuente de poder. Combinar tu kit con un <strong>UPS Forza</strong> mantiene tu señal activa y cuida tu
+              inversión.
+            </p>
+            <ul class="combo-list">
+              <li>Evita cortes en videollamadas, clases o trabajo remoto.</li>
+              <li>Regulación automática (AVR) ante fluctuaciones eléctricas.</li>
+              <li>Ahorra <strong>S/ 95</strong> llevando el Combo Starlink Gen 3 + UPS Forza 750VA.</li>
+            </ul>
+            <div class="combo-banner__actions">
+              <button class="btn btn--amber" type="button" data-quick-add="combo-starlink-forza">
+                Agregar Combo (S/ 2,090)
+              </button>
+              <a href="#contacto" class="btn btn--ghost">Pedir asesoría gratis</a>
+            </div>
+          </div>
+          <div class="combo-banner__visual">
+            <div class="combo-pair">
+              <img src="assets/images/starlink-kit.jpg" alt="Starlink Kit" loading="lazy" />
+              <div class="combo-plus">+</div>
+              <img src="assets/images/forza-ups-compact.jpg" alt="UPS Forza" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beneficios / Por qué Montech -->
+    <section class="section reveal" id="beneficios">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Por qué elegirnos</span>
+          <h2>Respaldo técnico en cada compra</h2>
+        </div>
+
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-card__icon">⚡</div>
+            <h3>Especialistas en Starlink y Forza</h3>
+            <p>Te guiamos para elegir el soporte correcto, la longitud de cable y la capacidad VA exacta.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-card__icon">🛡️</div>
+            <h3>Garantía y equipos originales</h3>
+            <p>Productos nuevos, sellados y con respaldo para que compres con total confianza.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-card__icon">🚚</div>
+            <h3>Envíos a Lima y Provincias</h3>
+            <p>Entrega rápida en Lima y envíos embalados a todo el Perú por Shalom u Olva Courier.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-card__icon">💬</div>
+            <h3>Atención directa por WhatsApp</h3>
+            <p>Cotizaciones al instante en Soles y soporte postventa sin bots ni esperas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonios / Clientes en Perú -->
+    <section class="section section--alt reveal" id="testimonios">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Clientes Montech</span>
+          <h2>Experiencias reales en todo el Perú</h2>
+          <p>Hogares, oficinas y negocios rurales que ya disfrutan internet estable y protegido.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="testimonial-card__stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p>
+              "Compré el combo Starlink Gen 3 con el UPS Forza 750VA para mi oficina en Valle Sagrado. Aunque hay
+              bajones de luz casi todos los días, el internet nunca se cae."
+            </p>
+            <div class="testimonial-card__author">
+              <strong>Diego R.</strong>
+              <span>Cusco · Combo Starlink + UPS Forza</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-card__stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p>
+              "Me asesoraron súper bien con el soporte de pared y el cable de 45 m. Llegó por Shalom a Arequipa súper
+              bien embalado y en menos de 48 horas."
+            </p>
+            <div class="testimonial-card__author">
+              <strong>Lucía M.</strong>
+              <span>Arequipa · Accesorios Starlink</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-card__stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p>
+              "Necesitaba estabilizadores Forza de 2200VA y un UPS con pantalla LCD para mi estudio. Pagué por Yape y me
+              entregaron el mismo día en Lima."
+            </p>
+            <div class="testimonial-card__author">
+              <strong>Jorge P.</strong>
+              <span>Lima · Estabilizadores y UPS Forza</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas frecuentes -->
+    <section class="section reveal" id="faq">
+      <div class="container container--narrow">
+        <div class="section__head">
+          <span class="eyebrow">Preguntas frecuentes</span>
+          <h2>Resolvemos tus dudas</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>¿Qué UPS Forza necesito para mantener encendido mi Starlink?</summary>
+            <p>
+              Un Starlink Estándar consume en promedio entre 50W y 75W. Con un <strong>UPS Forza NT-751 (750VA)</strong>
+              o <strong>SL-1002UL (1000VA)</strong> proteges la fuente y mantienes el internet activo durante apagones.
+              Puedes probar nuestro <a href="#calculadora" class="inline-link">asistente interactivo</a> arriba para
+              calcularlo con tus demás equipos.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Hacen envíos a provincias fuera de Lima?</summary>
+            <p>
+              Sí, enviamos a todo el Perú mediante <strong>Shalom</strong>, <strong>Olva Courier</strong> o agencia de
+              tu preferencia, con embalaje reforzado y número de seguimiento.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Venden los accesorios Starlink por separado?</summary>
+            <p>
+              Sí. Puedes pedir soportes de pared/techo, adaptadores de mástil, cables de 45 m y adaptadores Ethernet de
+              forma individual aunque ya tengas tu antena.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Qué medios de pago aceptan?</summary>
+            <p>
+              Aceptamos <strong>Yape, Plin</strong>, transferencias bancarias (BCP, BBVA, Interbank, Scotiabank) y
+              tarjetas de débito o crédito.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto y Ubicación -->
+    <section class="section section--alt reveal" id="contacto">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <span class="eyebrow">Contacto directo</span>
+            <h2>¿Listo para cotizar con Montech?</h2>
+            <p>
+              Escríbenos qué necesitas instalar o proteger y te respondemos con stock inmediato, precio en Soles y costo
+              de envío a tu ciudad.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-mini">
+                <span class="contact-mini__label">WhatsApp / Teléfono</span>
+                <strong id="contactPhone">+51 999 999 999</strong>
+              </div>
+              <div class="contact-mini">
+                <span class="contact-mini__label">Correo</span>
+                <strong id="contactEmail">ventas@montech.pe</strong>
+              </div>
+              <div class="contact-mini">
+                <span class="contact-mini__label">Horario</span>
+                <strong id="contactHours">Lun - Sáb: 9:00 AM - 7:00 PM</strong>
+              </div>
+              <div class="contact-mini">
+                <span class="contact-mini__label">Cobertura</span>
+                <strong id="contactAddress">Lima, Perú — Envíos a todo el país</strong>
+              </div>
+            </div>
+
+            <div class="map-card">
+              <iframe title="Ubicación y cobertura Montech Perú"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-77.12%2C-12.16%2C-76.96%2C-12.01&amp;layer=mapnik"
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <h3>Envíanos un mensaje rápido</h3>
+            <div class="form-group">
+              <label for="clientName">Tu nombre</label>
+              <input type="text" id="clientName" name="name" placeholder="Ej. Carlos Mendoza" required />
+            </div>
+            <div class="form-group">
+              <label for="clientCity">Ciudad / Distrito</label>
+              <input type="text" id="clientCity" name="city" placeholder="Ej. Lima - Miraflores / Cusco / Trujillo"
+                required />
+            </div>
+            <div class="form-group">
+              <label for="clientInterest">¿Qué producto te interesa?</label>
+              <select id="clientInterest" name="interest">
+                <option value="Kit Starlink">Kit Starlink (Gen 3 / Mini)</option>
+                <option value="Accesorios Starlink">Accesorios Starlink (soportes, cables, adaptador)</option>
+                <option value="Estabilizador o UPS Forza">Estabilizador o UPS Forza</option>
+                <option value="Combo Starlink + Forza">Combo Starlink + Forza</option>
+                <option value="Asesoría general">Asesoría / Otra consulta</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="clientMessage">Detalles de tu consulta</label>
+              <textarea id="clientMessage" name="message" rows="4"
+                placeholder="Cuéntanos qué equipos necesitas o si requieres envío a provincia..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--whatsapp btn--full">
+              Enviar consulta por WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#inicio" class="brand">
+          <img src="assets/logo.svg" alt="Logo Montech" class="brand__logo" width="34" height="34" />
+          <div class="brand__text">
+            <span class="brand__name">MONTECH</span>
+            <span class="brand__tag">Starlink &amp; Forza · Perú</span>
+          </div>
+        </a>
+        <p>Conectividad satelital y protección eléctrica confiable para hogares y empresas en todo el Perú.</p>
+      </div>
+
+      <div class="footer__links">
+        <a href="#inicio">Inicio</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#calculadora">Asistente Forza</a>
+        <a href="#testimonios">Clientes</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+
+      <p class="footer__copy">&copy; <span id="currentYear"></span> Montech Perú. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="#" class="wa-float" id="waFloatBtn" target="_blank" rel="noopener noreferrer"
+    aria-label="Chatear por WhatsApp con Montech">
+    <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor">
+      <path
+        d="M16.04 3C8.86 3 3.04 8.82 3.04 16c0 2.29.6 4.53 1.74 6.5L3 29l6.69-1.75a12.94 12.94 0 0 0 6.35 1.66h.01c7.17 0 13-5.82 13-13S23.22 3 16.04 3zm7.58 18.47c-.32.9-1.88 1.72-2.6 1.83-.66.1-1.5.14-2.42-.15-.56-.18-1.28-.42-2.2-.82-3.87-1.67-6.4-5.57-6.59-5.83-.19-.26-1.58-2.1-1.58-4.01 0-1.91 1-2.85 1.35-3.24.35-.39.77-.49 1.03-.49.26 0 .51.01.74.02.24.01.56-.09.88.67.32.77 1.1 2.68 1.2 2.88.1.19.16.42.03.68-.13.26-.19.42-.39.65-.19.23-.41.51-.58.68-.19.19-.39.4-.17.78.23.39 1 1.65 2.15 2.67 1.48 1.32 2.72 1.73 3.11 1.92.39.19.61.16.84-.1.23-.26.97-1.13 1.23-1.52.26-.39.51-.32.87-.19.35.13 2.26 1.07 2.65 1.26.39.19.65.29.74.45.1.16.1.93-.22 1.83z" />
+    </svg>
+  </a>
+
+  <!-- Modal de detalle de producto -->
+  <div class="modal-backdrop hidden" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <button class="modal__close" id="closeModalBtn" type="button" aria-label="Cerrar detalle">&times;</button>
+      <div class="modal__grid">
+        <div class="modal__img">
+          <img id="modalImage" src="" alt="" />
+        </div>
+        <div class="modal__body">
+          <div class="modal__tags">
+            <span class="tag tag--cyan" id="modalCategory"></span>
+            <span class="stock-pill" id="modalStock"></span>
+          </div>
+          <h3 id="modalTitle"></h3>
+          <div class="modal__price-row">
+            <span class="modal__price" id="modalPrice"></span>
+            <span class="price-old hidden" id="modalOldPrice"></span>
+          </div>
+          <p class="modal__desc" id="modalDesc"></p>
+          <ul class="modal__specs" id="modalSpecs"></ul>
+          <div class="modal__actions">
+            <button class="btn btn--primary" id="modalAddBtn" type="button">Agregar a cotización</button>
+            <a class="btn btn--whatsapp" id="modalWaBtn" href="#" target="_blank" rel="noopener noreferrer">
+              Pedir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Drawer del carrito de cotización -->
+  <div class="drawer-backdrop hidden" id="cartDrawerBackdrop" aria-hidden="true"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Carrito de cotización">
+    <div class="drawer__head">
+      <div>
+        <h3>Tu cotización</h3>
+        <span class="drawer__sub">Envía tu pedido por WhatsApp en 1 clic</span>
+      </div>
+      <button class="drawer__close" id="closeCartBtn" type="button" aria-label="Cerrar carrito">&times;</button>
+    </div>
+
+    <div class="drawer__items" id="cartItems">
+      <!-- Renderizado por js/app.js -->
+    </div>
+
+    <div class="drawer__foot" id="cartFooter">
+      <div class="drawer__customer">
+        <input type="text" id="cartClientName" placeholder="Tu nombre (opcional)" aria-label="Tu nombre" />
+        <input type="text" id="cartClientCity" placeholder="Ciudad / Distrito (ej. Lima, Cusco)"
+          aria-label="Ciudad o distrito" />
+      </div>
+      <div class="drawer__total">
+        <span>Total estimado</span>
+        <strong id="cartTotal">S/ 0</strong>
+      </div>
+      <button class="btn btn--whatsapp btn--full" id="checkoutWaBtn" type="button">
+        Enviar pedido por WhatsApp
+      </button>
+      <div class="drawer__secondary-actions">
+        <button class="btn-link" id="copyQuoteBtn" type="button">Copiar lista</button>
+        <button class="btn-link btn-link--danger" id="clearCartBtn" type="button">Vaciar</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Toast de notificación -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
