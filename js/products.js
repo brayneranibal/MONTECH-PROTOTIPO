@@ -9,10 +9,10 @@ const STORE_CONFIG = {
   brandName: "Montech",
   country: "Perú",
   // Número en formato internacional sin "+" ni espacios (Perú inicia con 51)
-  whatsappNumber: "51999999999",
+  whatsappNumber: "51913611791",
   email: "ventas@montech.pe",
-  phoneDisplay: "+51 999 999 999",
-  address: "Lima, Perú — Envíos a Lima y todo el Perú (Shalom / Olva)",
+  phoneDisplay: "+51 913 611 791",
+  address: "Av. Gonzales Prada, Juliaca — Envíos a Puno y todo el Perú",
   hours: "Lun - Sáb: 9:00 AM - 7:00 PM",
   currencySymbol: "S/ ",
   // Cambia a false si prefieres mostrar "Consultar precio" en lugar del monto
