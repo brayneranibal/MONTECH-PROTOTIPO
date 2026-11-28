@@ -128,11 +128,23 @@
 
     const generalMsg = `Hola ${STORE_CONFIG.brandName}, quiero información y precios en Soles sobre Starlink / Forza.`;
     const waUrl = buildWhatsAppUrl(generalMsg);
+
     document.getElementById("waFloatBtn").href = waUrl;
     const heroBtn = document.getElementById("heroWhatsappBtn");
     heroBtn.href = waUrl;
     heroBtn.target = "_blank";
     heroBtn.rel = "noopener noreferrer";
+
+    const phoneLink = document.getElementById("contactPhoneLink");
+    if (phoneLink) phoneLink.href = waUrl;
+
+    const emailLink = document.getElementById("contactEmailLink");
+    if (emailLink) emailLink.href = `mailto:${STORE_CONFIG.email}`;
+
+    const addressLink = document.getElementById("contactAddressLink");
+    if (addressLink) {
+      addressLink.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(STORE_CONFIG.address + ", Perú")}`;
+    }
   }
 
   // ---------------- Catálogo, filtros y ordenamiento ----------------

@@ -1321,6 +1321,12 @@ button {
   display: flex;
   flex-direction: column;
   gap: 0.2rem;
+  transition: border-color var(--transition), transform var(--transition);
+}
+
+.contact-mini--link:hover {
+  border-color: var(--cyan);
+  transform: translateY(-2px);
 }
 
 .contact-mini__label {

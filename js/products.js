@@ -12,7 +12,7 @@ const STORE_CONFIG = {
   whatsappNumber: "51913611791",
   email: "ventas@montech.pe",
   phoneDisplay: "+51 913 611 791",
-  address: "Av. Gonzales Prada, Juliaca — Envíos a Puno y todo el Perú",
+  address: "Av. Gonzales Prada, Juliaca - Puno",
   hours: "Lun - Sáb: 9:00 AM - 7:00 PM",
   currencySymbol: "S/ ",
   // Cambia a false si prefieres mostrar "Consultar precio" en lugar del monto
