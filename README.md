@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Montech Perú — Sitio Web Oficial (HTML, CSS y JS)
 
 Sitio web estático para **Montech Perú**, especializado en kits **Starlink**, accesorios de instalación y protección eléctrica **Forza** (estabilizadores, UPS y supresores) con precios en **Soles (`S/`)**, listo para publicarse gratis en **GitHub Pages**.
@@ -29,3 +30,6 @@ Abre `js/products.js`:
 3. Entra a **Settings → Pages**.
 4. En **Source**, selecciona **Deploy from a branch**, rama **`main`** y carpeta **`/ (root)`**, luego haz clic en **Save**.
 5. En 1 a 2 minutos tu web estará publicada en `https://TU_USUARIO.github.io/montech-web/`.
+=======
+# MONTECH-PROTOTIPO
+>>>>>>> 2d93b080e9aa8c5795b966a730fc0e668fc82f3f
